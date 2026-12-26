@@ -1,0 +1,6 @@
+student_id,name,roll_number,class_name,total_fee,paid_fee,scholarship_amount
+1001,Ali Khan,BSF-101,BS FinTech,50000,50000,0
+1002,Sara Ahmed,BSF-102,BS FinTech,50000,30000,5000
+1003,Usman Malik,BSF-103,BS FinTech,50000,20000,0
+1004,Ayesha Noor,BSF-104,BS FinTech,50000,50000,10000
+1005,Hamza Shah,BSF-105,BS FinTech,50000,10000,0
